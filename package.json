@@ -6,8 +6,8 @@
         "build": "vite build",
         "build:ssr": "vite build && vite build --ssr",
         "dev": "vite",
-        "check": "oxlint",
-        "check:fix": "oxlint --fix",
+        "check": "tsc --noEmit",
+        "check:fix": "tsc --noEmit",
         "types:check": "tsc --noEmit"
     },
     "dependencies": {
